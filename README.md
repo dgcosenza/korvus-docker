@@ -60,11 +60,17 @@ A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** con
 | Korvus | `1.0.0` |
 | Korvus Commit | `6a7fd97e27c9` |
 | Go | `1.27.5` |
-| Base OS | `Debian 13 (trixie-slim)` |
+| Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Last verified build (UTC) | `pending` |
+| Compressed size (per arch) | `amd64: 42.3 MB, arm64: 41.6 MB` |
+| Last verified build (UTC) | `2026-12-27` |
+| Published multi-arch digest | `dgcosenza/korvus@sha256:8fbe21ca563bd18a70dd4227384d1988d3bb1cc9a329212e279a4e3b5eb91b06` |
+| GHCR mirror | `ghcr.io/dgcosenza/korvus@sha256:8fbe21ca563bd18a70dd4227384d1988d3bb1cc9a329212e279a4e3b5eb91b06` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/korvus@sha256:8fbe21ca563bd18a70dd4227384d1988d3bb1cc9a329212e279a4e3b5eb91b06` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (0 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-146838`, `CVE-2026-154739`, `CVE-2026-154740`, `CVE-2026-16742`, `CVE-2026-54369` (+6 more in CI artifacts).
 <!-- versions:end -->
 
 ---
