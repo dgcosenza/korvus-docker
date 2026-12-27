@@ -1,0 +1,26 @@
+services:
+  korvus-exporter:
+    image: dgcosenza/korvus:latest
+    container_name: korvus-exporter
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=32m
+    volumes:
+      - ./kubeconfig:/home/korvus/.kube/config:ro
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      TZ: UTC
+      KORVUS_EXPORTER_ADDR: ":8080"
+      KORVUS_EXPORTER_INTERVAL: "10m"
+    command:
+      - exporter
+      - --kubeconfig
+      - /home/korvus/.kube/config
+      - --group-by
+      - namespace
