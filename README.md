@@ -64,10 +64,10 @@ A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** con
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 42.3 MB, arm64: 41.6 MB` |
-| Last verified build (UTC) | `2026-12-29` |
-| Published multi-arch digest | `dgcosenza/korvus@sha256:cc07a7a2ef231793e03ca845a5b7d8ac2e9095603602585b7d701937b41ba8f1` |
-| GHCR mirror | `ghcr.io/dgcosenza/korvus@sha256:cc07a7a2ef231793e03ca845a5b7d8ac2e9095603602585b7d701937b41ba8f1` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/korvus@sha256:cc07a7a2ef231793e03ca845a5b7d8ac2e9095603602585b7d701937b41ba8f1` |
+| Last verified build (UTC) | `2026-12-30` |
+| Published multi-arch digest | `dgcosenza/korvus@sha256:8f5da182c000771f9b0dfd0c0dba880dd87a4e8122862bdf2cdc04f1df3234e4` |
+| GHCR mirror | `ghcr.io/dgcosenza/korvus@sha256:8f5da182c000771f9b0dfd0c0dba880dd87a4e8122862bdf2cdc04f1df3234e4` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/korvus@sha256:8f5da182c000771f9b0dfd0c0dba880dd87a4e8122862bdf2cdc04f1df3234e4` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
 
