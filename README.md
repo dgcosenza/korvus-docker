@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Observability & Alerts):** FNX Labs Kubernetes orphaned-resource scanner, CLI, and Prometheus exporter that detects unused ConfigMaps, Secrets, Services, PVCs, and workloads across clusters.
+
 A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Korvus](https://github.com/dgcosenza/korvus), the fast, hardened Kubernetes orphaned resource scanner and Prometheus exporter (independent MIT fork of `yonahd/kor`). Compiled natively as a static Go binary (`CGO_ENABLED=0`) from pinned `dgcosenza/korvus` source and copied into a minimal flattened runtime stage. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/korvus`](https://hub.docker.com/r/dgcosenza/korvus)
