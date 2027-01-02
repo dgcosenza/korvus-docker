@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/korvus` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [1.0.0] - 2027-01-02
+
+### Automated Daily Build
+- Verified components: Korvus `1.0.0`, Korvus Commit `6a7fd97e27c9`, Go `1.27.5`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (17 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/korvus@sha256:31df34f051d14cdb78ef76f3baf9e1c4c9270a1d7b3d5a2c71c8dddbf573237e` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [1.0.0] - 2027-01-01
 
 ### Automated Daily Build
